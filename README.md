@@ -12,7 +12,7 @@ Passionate about building secure applications, solving algorithmic problems, and
 
 ## 🚀 About Me
 
-- 🎓 B.Tech CSE (AI & ML)
+- 🎓 B.Tech (AI & ML)
 - 🔐 Interested in Cybersecurity & Ethical Hacking
 - 🤖 Learning AI, Machine Learning & System Design
 - 💻 Solving Data Structures & Algorithms daily
